@@ -1,18 +1,77 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
     <head>
-        <title>techshop</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>TechShop</title>
+        <link rel="stylesheet" href="style.css">
     </head>
     <body>
-        <!--Navigation-->
-        <nav>
-            <ul>
-                <li><a href="#About us"></a></li>
-            </ul>
-        </nav>
-        <!--About us section-->
-        <section id = "About us">
-            <h2>About us</h2>
-        </section>
+        <header class="site-header">
+            <a href="#" class="logo">TechShop</a>
+            <nav>
+                <ul>
+                    <li><a href="#about-us">About us</a></li>
+                    <li><a href="#products">Products</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <!-- About us -->
+            <section id="about-us" class="about">
+                <h2>About us</h2>
+                <p>
+                    TechShop sells stickers and tech accessories for people who like to
+                    personalise their gadgets. Every pack is designed to be durable, easy
+                    to apply and fun to use.
+                </p>
+                <p>
+                    We're a small team and we're growing. Thanks for supporting us while
+                    we build.
+                </p>
+            </section>
+
+            <!-- Products -->
+            <section id="products" class="products">
+                <h2>Our products</h2>
+
+                <div class="product-grid">
+                    <article class="product-card">
+                        <img src="images/tech-stickers.jpg" alt="Tech Stickers Pack">
+                        <h3>Tech Stickers Pack</h3>
+                        <p class="description">10 waterproof vinyl stickers for laptops and phones.</p>
+                        <p class="price">KSh 500</p>
+                        <button class="buy-btn" data-product-id="tech-pack" data-price="500">
+                            Buy now
+                        </button>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="images/anime-stickers.jpg" alt="Anime Stickers Pack">
+                        <h3>Anime Stickers Pack</h3>
+                        <p class="description">12 glossy stickers inspired by your favourite shows.</p>
+                        <p class="price">KSh 600</p>
+                        <button class="buy-btn" data-product-id="anime-pack" data-price="600">
+                            Buy now
+                        </button>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="images/mega-bundle.jpg" alt="Mega Sticker Bundle">
+                        <h3>Mega Sticker Bundle</h3>
+                        <p class="description">Both packs plus 5 bonus stickers, at a better price.</p>
+                        <p class="price">KSh 950</p>
+                        <button class="buy-btn" data-product-id="mega-bundle" data-price="950">
+                            Buy now
+                        </button>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>&copy; 2026 TechShop. All rights reserved.</p>
+        </footer>
     </body>
 </html>
